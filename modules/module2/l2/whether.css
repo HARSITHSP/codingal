@@ -1,0 +1,35 @@
+body {
+    background-color: mediumblue;
+    background-image: linear-gradient(to bottom, navy, green);
+    background-repeat: no-repeat;
+    background-position: top center;
+    font-family: Arial, sans-serif;
+}
+@keyframes floatcloud{
+form {
+    transform: translateY(0);
+}
+
+to {
+    transform: transform(20px);
+}
+}
+
+.fact-card {
+
+    background-color: midnightblue;
+
+    border-radius: 12px;
+
+    color: white;
+
+}
+
+
+<div class="fact-card">
+
+.fact-card h2 {
+
+    color: coral;
+
+}
