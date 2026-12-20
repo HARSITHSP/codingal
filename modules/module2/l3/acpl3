@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my hotels menu card</title>
+
+        <style>
+            body { background-color: blue;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    }
+    .hotel-name{
+    font-size: 65px;
+    font-weight: bold;
+    color: orange;
+text-shadow:  3px 3px yellow;
+}
+.menu-card{
+font-size: 85px;
+font-weight: bold;
+color: yellow;
+text-shadow: 3px 3px orange;
+}
+.menu {
+
+font-style: italic;
+
+color: lightblue;
+
+text-transform: capitalize;
+}
+.cyan {
+
+text-transform: uppercase;
+
+text-decoration: underline;
+
+color: brown;
+
+}
+.idol {
+
+font-weight: bold;
+
+color: darkgreen;
+
+}
+.foodie {
+
+text-decoration: line-through;
+
+color: gray;
+
+}
+.thank {
+
+font-size: 28px;
+
+font-weight: bold;
+
+color: silver;
+
+transform: rotate(15deg);
+
+}
+            </style>
+    </head>
+    <body>
+    <h1 class="hotel-name">Haps Hotel</h1>
+<h1 class="menu-card"><i>menu</i></h1>
+<h5 style ="color: green;">star dish of the week</h5>
+<h6 class ="dish">korean cheese lava pizza</h6>
+<p class="menu"> choco lava crossiant</p>
+<p class="cyan"> blueburry cheese cake  </p>
+<h4>must have</h4>
+<h5 class="idol">desserts</h5>
+<ul>pudding</ul>
+<ul>cakes</ul>
+<ul>icecream</ul>
+<ul>mango crumbs</ul>
+<h5 class="foodie">chips</h5>
+<ul>crumbs</ul>
+<ul>nutty chumbs</ul>
+<ul>mango chips</ul>
+<ul>beetrot chips</ul><br>
+<h1  class="thank">thank you all </h1>
+</body>
+</html>
