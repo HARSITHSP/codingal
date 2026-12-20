@@ -5,14 +5,26 @@ body {
     background-position: top center;
     font-family: Arial, sans-serif;
 }
-@keyframes floatcloud{
-form {
-    transform: translateY(0);
 }
 
-to {
-    transform: transform(20px);
+.cloud {
+    width: 60px;
+    height: 60px;
+    background-color: blue;
+    border-radius: 50%;
+    animation: float 3s infinate alternate;
 }
+
+@keyframes float{
+    from {
+        background-color: yellow;
+    }
+
+    to {
+        background-color: blanchedalmond;
+    }
+
+
 }
 
 .fact-card {
