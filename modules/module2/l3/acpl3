@@ -67,8 +67,8 @@ transform: rotate(15deg);
     <body>
     <h1 class="hotel-name">Haps Hotel</h1>
 <h1 class="menu-card"><i>menu</i></h1>
-<h5 style ="color: green;">star dish of the week</h5>
-<h6 class ="dish">korean cheese lava pizza</h6>
+<h3 style ="color: red;">star dish of the week</h3>
+<h4 >korean cheese lava pizza</h4>
 <p class="menu"> choco lava crossiant</p>
 <p class="cyan"> blueburry cheese cake  </p>
 <h4>must have</h4>
