@@ -5,7 +5,7 @@ body {
     background-position: top center;
     font-family: Arial, sans-serif;
 }
-}
+
 
 .cloud {
     width: 60px;
@@ -38,10 +38,9 @@ body {
 }
 
 
-<div class="fact-card">
 
-.fact-card h2 {
+
+.fact-card h2{
 
     color: coral;
-
 }
