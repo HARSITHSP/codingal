@@ -36,7 +36,20 @@ body {
     color: white;
 
 }
+.forecast {
+    font-size: 70px;
+    animation: floatCloud 3s infinite alternate;
+}
 
+@keyframes floatCloud {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(20px);
+    }
+}
 
 
 
